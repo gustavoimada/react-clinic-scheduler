@@ -1,5 +1,16 @@
 # React Clinic Scheduler
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Status-Completed-brightgreen" />
+  <img src="https://img.shields.io/badge/Frontend-React-61DAFB" />
+  <img src="https://img.shields.io/badge/Backend-Node.js-339933" />
+  <img src="https://img.shields.io/badge/API-Express-black" />
+  <img src="https://img.shields.io/badge/Database-MongoDB-47A248" />
+  <img src="https://img.shields.io/badge/ODM-Mongoose-red" />
+  <img src="https://img.shields.io/badge/UI-Styled%20Components-db7093" />
+  <img src="https://img.shields.io/badge/App-Clinic%20Management-blue" />
+</p>
+
 O **React Clinic Scheduler** é um sistema web full stack para gerenciamento de pacientes e agendamento de consultas. O projeto combina uma interface em **React** com uma **API REST em Node.js/Express** e persistência em **MongoDB**, mostrando uma evolução prática para aplicações com frontend componentizado, backend separado e banco NoSQL.
 
 ## Objetivo
