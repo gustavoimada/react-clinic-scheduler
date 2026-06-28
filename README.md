@@ -69,41 +69,6 @@ frontend/
   .env.example
 ```
 
-## Como Executar
-
-### 1. Backend
-
-```bash
-cd backend
-npm install
-cp .env.example .env
-npm run dev
-```
-
-Variáveis principais:
-
-```env
-PORT=5000
-MONGODB_URI=mongodb://localhost:27017/react_clinic_scheduler
-```
-
-### 2. Frontend
-
-Em outro terminal:
-
-```bash
-cd frontend
-npm install
-cp .env.example .env
-npm start
-```
-
-Variável principal:
-
-```env
-REACT_APP_API_URL=http://localhost:5000
-```
-
 ## Principais Endpoints
 
 ### Pacientes
